@@ -26,6 +26,19 @@ def login():
      return account_name_in
 account_name = login()
 
+def withdraw():
+     while True:
+          withdraw_amount = int(input("wright amount you want to withdraw: "))
+          print(withdraw_amount)
+          withdraw_question = input("is this amount you want to withdraw? yes or no: ")
+          if withdraw_question == "yes":
+               accounts[account_name]["balance"] -= withdraw_amount
+               print("the action completed")
+               break
+          else:
+               print("please write the amount again")
+withdraw()
+
 while True:
      action = input("what would you like to do? "
                     "\nknow your balance, "
